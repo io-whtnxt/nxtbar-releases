@@ -1,8 +1,8 @@
 # NxtBar 1.6.0
 
-## Video Engine (MiniMax H3) template
+## Video Engine (VideoMart E4) template
 
-- New built-in service template for the MiniMax-H3 video engine (`mlx-serve`): the host popover gets a click-to-toggle start/stop row with a live status dot, probing the engine's `/v1/models` endpoint. Start/stop run over ssh as launchd-scoped `kickstart` / `kill TERM` on the job label — never name-pattern kills, so unrelated processes can't be caught in the crossfire.
+- New built-in service template for the VideoMart E4 video engine (`mlx-serve`): the host popover gets a click-to-toggle start/stop row with a live status dot, probing the engine's `/v1/models` endpoint. Start/stop run over ssh as launchd-scoped `kickstart` / `kill TERM` on the job label — never name-pattern kills, so unrelated processes can't be caught in the crossfire.
 
 ## Fixes
 
